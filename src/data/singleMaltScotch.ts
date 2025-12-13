@@ -7,12 +7,6 @@ const singleMaltScotch: Whisky[] = [
     region: "Speyside",
   },
   {
-    name: "Balvenie Carribean Cask 14",
-    proof: 86,
-    region: "Speyside",
-    age: 14,
-  },
-  {
     name: "Glenkinchie 20",
     proof: 110.2,
     region: "Lowland",
@@ -35,28 +29,10 @@ const singleMaltScotch: Whisky[] = [
     region: "Island",
   },
   {
-    name: "Highland Park 12: Viking Honour",
-    proof: 86,
-    region: "Island",
-    age: 12,
-  },
-  {
     name: "Highland Park 16: Wings of the Eagle",
     proof: 89,
     region: "Island",
     age: 16,
-  },
-  {
-    name: "Highland Park 17: The Dark",
-    proof: 52.9 * 2,
-    region: "Island",
-    age: 17,
-  },
-  {
-    name: "Highland Park 17: The Light",
-    proof: 52.9 * 2,
-    region: "Island",
-    age: 17,
   },
   {
     name: "Highland Park Full Volume",
@@ -69,9 +45,15 @@ const singleMaltScotch: Whisky[] = [
     region: "Island",
   },
   {
-    name: "Tamdhu 15",
-    proof: 92,
-    region: "Speyside",
+    name: "Scotch Malt Whisky Society 4.393 \"Fireworks on Orkney\"",
+    proof: 62.3 * 2,
+    region: "Island (Highland Park Distillery)",
+    age: 15,
+  },
+  {
+    name: "Scotch Malt Whisky Society 58.57 \"Exceeds Expectation\"",
+    proof: 57.6 * 2,
+    region: "Speyside (Strathisla Distillery)",
     age: 15,
   },
   {
@@ -113,31 +95,21 @@ const singleMaltScotch: Whisky[] = [
     age: 10,
   },
   {
-    name: "Laphroaig Quarter Cask",
-    proof: 96,
-    region: "Islay",
-  },
-  {
     name: "Laphroaig Càirdeas 2021 Pedro Ximenez Casks",
     proof: 58.9 * 2,
     region: "Islay",
-  },
-  {
-    name: "Laphroaig Elements L2.0",
-    proof: 119.2,
-    region: "Islay",
-  },
-  {
-    name: "Glenfarclas 10",
-    proof: 80,
-    region: "Highland",
-    age: 10,
   },
   {
     name: "Benromach Sassicaia Wood Finish",
     proof: 90,
     region: "Speyside",
     age: 9,
+  },
+  {
+    name: "Benromach 10",
+    proof: 86,
+    region: "Speyside",
+    age: 10,
   },
   {
     name: "Glenmorangie A Tale of Cake",
@@ -150,19 +122,13 @@ const singleMaltScotch: Whisky[] = [
     region: "Highland",
   },
   {
-    name: "Glenmorangie Signet Reserve",
+    name: "Glenmorangie A Tale of Ice Cream",
     proof: 92,
     region: "Highland",
   },
   {
-    name: "GlenAllachie 18",
-    proof: 92,
-    region: "Speyside",
-    age: 18,
-  },
-  {
-    name: "Glenglassaugh Sandend",
-    proof: 101,
+    name: "Glenmorangie A Midwinter Night's Dram",
+    proof: 86,
     region: "Highland",
   },
   {
@@ -207,33 +173,28 @@ const singleMaltScotch: Whisky[] = [
     age: 11,
   },
   {
-    name: "Lagavulin 16",
-    proof: 86,
-    region: "Islay",
-    age: 16,
-  },
-  {
-    name: "GlenDronach 12",
-    proof: 86,
-    region: "Highland",
-    age: 12,
-  },
-  {
-    name: "Auchentoshan Three Wood",
-    proof: 86,
-    region: "Lowland",
-  },
-  {
-    name: "Glencadam",
+    name: "Glencadam 10",
     proof: 92,
     region: "Highland",
     age: 10,
+  },
+  {
+    name: "Glencadam 15",
+    proof: 92,
+    region: "Highland",
+    age: 15,
   },
   {
     name: "Kirkland 15",
     proof: 92,
     region: "Highland",
     age: 15,
+  },
+  {
+    name: "Kirkland 16",
+    proof: 92,
+    region: "Highland",
+    age: 16,
   },
   {
     name: "Kirkland 17",

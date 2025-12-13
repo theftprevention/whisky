@@ -2,8 +2,9 @@
   <main>
     <h1>Jacob's Whisky Menu</h1>
     <p>
-      If a whisky has the <MixIcon /> icon, then it can be used in cocktails. Otherwise, I recommend
-      enjoying it by itself (whether that's neat or on the rocks)!
+      If a whisky has the <MixIcon /> icon, then I recommend mixing it into a cocktail.
+      Otherwise, I recommend enjoying it by itself, whether that's <em>on the rocks</em>
+      (with ice) or <em>neat</em> (without ice)!
     </p>
     <WhiskyMenu
       v-for="category of categories"
