@@ -2,12 +2,13 @@
   <svg
     xmlns="http://www.w3.org/2000/svg"
     xmlns:xlink="http://www.w3.org/1999/xlink"
-    fill="#FFFFFF"
+    fill="currentColor"
     height="800px"
     width="800px"
     version="1.1"
     viewBox="0 0 463.002 463.002"
     enable-background="new 0 0 463.002 463.002"
+    class="mix-icon"
   >
     <g>
       <path
