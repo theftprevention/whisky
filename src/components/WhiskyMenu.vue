@@ -16,7 +16,7 @@
               </span>
             </div>
           </th>
-          <th class="whisky-age">
+          <th :class="['whisky-age', { 'whisky-sorted-column': sort === 'age' }]">
             <div class="whisky-menu-header whisky-menu-header-sortable" @click="sortBy('age')">
               <div class="whisky-menu-header-text">
                 Age
@@ -33,7 +33,7 @@
               </div>
             </div>
           </th>
-          <th class="whisky-proof">
+          <th :class="['whisky-proof', { 'whisky-sorted-column': sort === 'proof' }]">
             <div class="whisky-menu-header whisky-menu-header-sortable" @click="sortBy('proof')">
               <div class="whisky-menu-header-text">
                 Proof
@@ -54,17 +54,25 @@
           <td class="whisky-mix">
             <MixIcon v-if="mix" />
           </td>
-          <td class="whisky-description">
+          <td :class="['whisky-description', { 'whisky-sorted-column': sort === 'name' }]">
             <div class="whisky-name">{{ name }}</div>
             <div v-if="showRegion && region" class="whisky-region">{{ region }}</div>
           </td>
-          <td class="whisky-age">
-            <template v-if="age != null">
+          <td :class="['whisky-age', { 'whisky-sorted-column': sort === 'age' }]">
+            <div class="whisky-numeric-property" v-if="age != null">
               {{ `${age} year${age === 1 ? '' : 's'}` }}
-            </template>
+            </div>
           </td>
-          <td class="whisky-abv">{{ proof / 2 }}%</td>
-          <td class="whisky-proof">{{ proof }}</td>
+          <td :class="['whisky-abv', { 'whisky-sorted-column': sort === 'proof' }]">
+            <div class="whisky-numeric-property">
+              {{ proof / 2 }}%
+            </div>
+          </td>
+          <td :class="['whisky-proof', { 'whisky-sorted-column': sort === 'proof' }]">
+            <div class="whisky-numeric-property">
+              {{ proof }}
+            </div>
+          </td>
         </tr>
       </tbody>
     </table>
@@ -121,7 +129,7 @@ function sortBy(key: Sort) {
     ascending.value = !ascending.value;
   } else {
     sort.value = key;
-    ascending.value = true;
+    ascending.value = key === 'name';
   }
 }
 </script>
