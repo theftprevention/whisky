@@ -2,32 +2,30 @@ import type { Whisky } from '../types/whisky';
 
 const rye: Whisky[] = [
   {
-    name: "Grand Traverse Isles O' Rye",
-    proof: 100,
-    region: "Traverse City, MI",
-    mix: true,
+    name: "Old Overholt 12-year Cask Strength",
+    proof: 117,
+    region: "Clermont, KY",
   },
   {
     name: "Colonel E.H. Taylor Straight Rye",
     proof: 100,
     region: "Frankfort, KY",
-  },
-  {
-    name: "Angel's Envy Peated Cask Rye",
-    proof: 100,
-    region: "Louisville, KY",
-    age: 6,
-  },
-  {
-    name: "New Riff Kentucky Straight Rye",
-    proof: 100,
-    region: "Newport, KY",
     mix: true,
   },
   {
-    name: "Smoke Wagon Malted Straight Rye",
-    proof: 57.95 * 2,
-    region: "Las Vegas, NV",
+    name: "Middle West Cask Strength Rye",
+    proof: 124.6,
+    region: "Columbus, OH",
+  },
+  {
+    name: "A Midwinter Night's Dram Act 12 Scene 7",
+    proof: 49.3 * 2,
+    region: "Park City, UT",
+  },
+  {
+    name: "Sagamore Spirit Reseve Series PX Sherry Finish",
+    proof: 106,
+    region: "Baltimore, MD",
   },
 ];
 

@@ -1,10 +1,19 @@
 <template>
   <main>
     <h1>Jacob's Whisky Menu</h1>
+    <h2>Saturday, December 12, 2026</h2>
     <p>
       If a whisky has the <MixIcon /> icon, then I recommend mixing it into a cocktail.
-      Otherwise, I recommend enjoying it by itself, whether that's <em>on the rocks</em>
-      (with ice) or <em>neat</em> (without ice)!
+      Otherwise, I recommend enjoying it by itself, whether that's <strong>on the rocks</strong>
+      (with ice) or <strong>neat</strong> (without ice)!
+    </p>
+    <p>
+      This menu is a curated selection for this evening. If a bottle is sealed, then it's
+      here because it's meant to be opened and enjoyed; please don't hesitate to do so!
+    </p>
+    <p>
+      If you're curious to see the <strong>full collection</strong>, you can
+      <a href="https://onlydrams.app/collections/theftprevention" target="_blank">check it out here!</a>
     </p>
     <WhiskyMenu
       v-for="category of categories"
@@ -31,19 +40,14 @@ const categories: {
   id: string;
 }[] = [
   {
-    title: 'Single Malt Scotch',
-    whiskies: singleMaltScotch,
-    id: 'single-malt-scotch',
-  },
-  {
-    title: 'Blended Scotch',
-    whiskies: blendedScotch,
-    id: 'blended-scotch',
-  },
-  {
     title: 'Bourbon',
     whiskies: bourbon,
     id: 'bourbon',
+  },
+  {
+    title: 'Single Malt Scotch',
+    whiskies: singleMaltScotch,
+    id: 'single-malt-scotch',
   },
   {
     title: 'Rye Whisky',
@@ -54,6 +58,11 @@ const categories: {
     title: 'Japanese Whisky',
     whiskies: japanese,
     id: 'japanese',
+  },
+  {
+    title: 'Blended Scotch',
+    whiskies: blendedScotch,
+    id: 'blended-scotch',
   },
 ];
 </script>

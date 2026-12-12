@@ -31,10 +31,9 @@ const bourbon: Whisky[] = [
     mix: true,
   },
   {
-    name: "Old Fitzgerald 8 Year Bottled-in-Bond",
-    proof: 100,
-    region: "Bardstown, KY",
-    age: 8,
+    name: "Penelope Rio",
+    proof: 98,
+    region: "St. Louis, MO",
   },
   {
     name: "Old Fitzgerald 7 Year Bottled-in-Bond",
@@ -65,21 +64,16 @@ const bourbon: Whisky[] = [
     age: 10,
   },
   {
-    name: "Larceny Barrel Proof Batch C923",
-    proof: 126.4,
-    region: "Bardstown, KY",
-  },
-  {
-    name: "Elijah Craig VA ABC Private Barrel",
-    proof: 59.7 * 2,
-    region: "Bardstown, KY",
-    age: 8,
-  },
-  {
     name: "Elijah Craig Barrel Proof Batch B523",
     proof: 124.2,
     region: "Bardstown, KY",
     age: 11,
+  },
+  {
+    name: "Old Grand-Dad 114",
+    proof: 114,
+    region: "Clermont, KY",
+    mix: true,
   },
   {
     name: "Knob Creek Single Barrel Select",
@@ -87,21 +81,14 @@ const bourbon: Whisky[] = [
     region: "Clermont, KY",
   },
   {
-    name: "Knob Creek 12 Year",
-    proof: 100,
-    region: "Clermont, KY",
-    age: 12,
-    mix: true,
-  },
-  {
     name: "Buffalo Trace",
     proof: 90,
     region: "Franklin County, KY",
   },
   {
-    name: "Blue Run Reflection I",
-    proof: 95,
-    region: "Bardstown, KY",
+    name: "Wild Turkey Kentucky Spirit Single Barrel",
+    proof: 101,
+    region: "Lawrenceburg, KY",
   },
   {
     name: "Weller Special Reserve",
@@ -109,47 +96,19 @@ const bourbon: Whisky[] = [
     region: "Frankfort, KY"
   },
   {
-    name: "Heaven Hill Grain to Glass Limited Edition: Chinquapin Finish",
-    proof: 105,
-    region: "Bardstown, KY",
-    age: 7,
+    name: "Town Branch Single Barrel (Frazier History Museum Barrel Pick)",
+    proof: 113.5,
+    region: "Lexington, KY",
   },
   {
-    name: "Four Roses Single Barrel Recipe OESO",
-    proof: 100,
-    region: "Lawrenceburg, KY",
-  },
-  {
-    name: "Barrell Cask Finish Series: P.X. Sherry",
-    proof: 57.76 * 2,
-    region: "Louisville, KY",
-    age: 6,
-  },
-  {
-    name: "Angel's Envy Two-Grain Bourbon",
-    proof: 112,
-    region: "Louisville, KY",
-  },
-  {
-    name: "Old Forester 1910 Extra Extra Old",
-    proof: 93,
-    region: "Louisville, KY",
-  },
-  {
-    name: "Old Forester 1924 10-Year-Old",
-    proof: 100,
-    region: "Louisville, KY",
-    age: 10,
+    name: "Town Branch Small Batch Maple Stout Finish",
+    proof: 94,
+    region: "Lexington, KY",
   },
   {
     name: "W.F. Hookerbutt's Reserve Private Stock",
     proof: 90,
     region: "Louisville, KY",
-  },
-  {
-    name: "Town Branch Single Barrel Reserve (Frazier History Museum Barrel Pick)",
-    proof: 113.5,
-    region: "Lexington, KY",
   },
 ];
 

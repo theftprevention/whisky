@@ -2,11 +2,6 @@ import type { Whisky } from '../types/whisky';
 
 const japanese: Whisky[] = [
   {
-    name: "Nikka Whisky From the Barrel",
-    proof: 51.4 * 2,
-    region: "Japan",
-  },
-  {
     name: "Yamazaki 12",
     proof: 86,
     region: "Japan",
@@ -17,6 +12,18 @@ const japanese: Whisky[] = [
     proof: 86,
     region: "Japan",
     mix: true,
+  },
+  {
+    name: "Shibui Pure Malt",
+    proof: 86,
+    region: "Japan",
+    age: 10,
+  },
+  {
+    name: "Hatozaki Omakase Collection Mizunara Cask Finish",
+    proof: 92,
+    region: "Japan",
+    age: 8,
   },
 ];
 

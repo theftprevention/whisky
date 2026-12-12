@@ -7,32 +7,15 @@ const singleMaltScotch: Whisky[] = [
     region: "Speyside",
   },
   {
-    name: "Glenkinchie 20",
-    proof: 110.2,
-    region: "Lowland",
-    age: 20,
-  },
-  {
-    name: "Glenkinchie Distillers Edition 1990",
+    name: "Edradour 10",
     proof: 86,
-    region: "Lowland",
-    age: 14,
-  },
-  {
-    name: "Highland Park Magnus",
-    proof: 80,
-    region: "Island",
+    region: "Highland",
+    age: 10,
   },
   {
     name: "Highland Park Valknut",
     proof: 46.8 * 2,
     region: "Island",
-  },
-  {
-    name: "Highland Park 16: Wings of the Eagle",
-    proof: 89,
-    region: "Island",
-    age: 16,
   },
   {
     name: "Highland Park Full Volume",
@@ -43,6 +26,16 @@ const singleMaltScotch: Whisky[] = [
     name: "Highland Park Cask Strength Release No. 4",
     proof: 64.3 * 2,
     region: "Island",
+  },
+  {
+    name: "Highland Park Heather",
+    proof: 63.6 * 2,
+    region: "Island",
+  },
+  {
+    name: "Glenfiddich 21 Reserva Rum Cask Finish",
+    proof: 80,
+    region: "Speyside",
   },
   {
     name: "Scotch Malt Whisky Society 4.393 \"Fireworks on Orkney\"",
@@ -84,8 +77,18 @@ const singleMaltScotch: Whisky[] = [
     region: "Highland",
   },
   {
-    name: "GlenDronach Port Wood",
-    proof: 92,
+    name: "GlenDronach Ode to the Dark",
+    proof: 101.6,
+    region: "Highland",
+  },
+  {
+    name: "GlenDronach Ode to the Embers",
+    proof: 96.8,
+    region: "Highland",
+  },
+  {
+    name: "GlenDronach Ode to the Valley",
+    proof: 92.4,
     region: "Highland",
   },
   {
@@ -122,34 +125,13 @@ const singleMaltScotch: Whisky[] = [
     region: "Highland",
   },
   {
-    name: "Glenmorangie A Tale of Ice Cream",
-    proof: 92,
-    region: "Highland",
-  },
-  {
-    name: "Glenmorangie A Midwinter Night's Dram",
-    proof: 86,
-    region: "Highland",
-  },
-  {
-    name: "Bruichladdich Port Charlotte Islay Barley 2013",
-    proof: 100,
-    region: "Islay",
-  },
-  {
-    name: "Edradour 10",
-    proof: 86,
-    region: "Highland",
-    age: 10,
-  },
-  {
-    name: "Signatory Vintage Glenlivet 17 Cask Strength",
-    proof: 62.2 * 2,
-    region: "Speyside",
-    age: 17,
-  },
-  {
     name: "Bowmore 12",
+    proof: 80,
+    region: "Islay",
+    age: 12,
+  },
+  {
+    name: "Bowmore 12 Sherry Cask Finish",
     proof: 80,
     region: "Islay",
     age: 12,
@@ -161,28 +143,10 @@ const singleMaltScotch: Whisky[] = [
     age: 11,
   },
   {
-    name: "Lagavulin 11 Offerman Edition: Guinness Cask",
-    proof: 92,
-    region: "Islay",
-    age: 11,
-  },
-  {
     name: "Lagavulin 11 Offerman Edition: Caribbean Rum Cask Finish",
     proof: 92,
     region: "Islay",
     age: 11,
-  },
-  {
-    name: "Glencadam 10",
-    proof: 92,
-    region: "Highland",
-    age: 10,
-  },
-  {
-    name: "Glencadam 15",
-    proof: 92,
-    region: "Highland",
-    age: 15,
   },
   {
     name: "Kirkland 15",
@@ -191,21 +155,10 @@ const singleMaltScotch: Whisky[] = [
     age: 15,
   },
   {
-    name: "Kirkland 16",
-    proof: 92,
-    region: "Highland",
-    age: 16,
-  },
-  {
-    name: "Kirkland 17",
+    name: "Kirkland 18",
     proof: 92,
     region: "Speyside",
-    age: 17,
-  },
-  {
-    name: "Kirkland Islay",
-    proof: 100,
-    region: "Islay",
+    age: 18,
   },
 ];
 
